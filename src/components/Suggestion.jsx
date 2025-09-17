@@ -9,7 +9,7 @@ import React from "react";
     const videos = [
         {
             title: "Video 1",
-            url: "https://youtu.be/0na2VPn-TIw?feature=shared",
+            url: "https://www.youtube.com/embed/4iRnfJ13Ofs?si=IKy0e135jQzEcdEm",
         },
         {
             title: "Video 2",
